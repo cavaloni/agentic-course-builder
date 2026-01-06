@@ -1,0 +1,1 @@
+"""Verification and detection utilities."""
